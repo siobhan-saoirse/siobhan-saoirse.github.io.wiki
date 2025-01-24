@@ -1,0 +1,9 @@
+Kern3l, also known as Daria-chan is a female (🏳️‍⚧️ MtF) Russian-Estonian 19-year-old programmer, mad scientist, content creator and the wife of Siobhan-chan. She helps Siobhan-chan with accuracy in her mods, along with her helping Siobhan-chan with many things.
+
+# History
+Before August 9th, 2024. Kern3l and Siobhan-chan were friends. Since that day, they were both married and often hang out with each other, while also giving each other some love almost every day.
+
+## Abilities
+Kern3l has the same abilities as Siobhan-chan, with a few differences:
+- Kern3l is 20% more overweight than Siobhan-chan. She weighs 350 lbs (158.7572 kg), making it even harder to move than it is for Siobhan.
+- Kern3l can have heart eyes if Siobhan-chan is comforting her, or being given some love.
