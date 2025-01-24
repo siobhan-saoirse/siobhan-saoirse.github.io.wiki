@@ -26,4 +26,4 @@ Let's get to the actual good stuff.  In 2023, Siobhan injected GMod Player DNA i
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/kernalandsiobhan.gif?raw=true" width="128"/>
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/paint3d_siobhan_drawing_transparent.png?raw=true" width="128"/>
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/simplistic_siob_commo_color_transparent.png?raw=true" width="128"/>
-<img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/siobhan_whimsy_color.png?raw=true" width="128"/>
+<img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/siobhan_whimsy_color_transparent.png?raw=true" width="128"/>
