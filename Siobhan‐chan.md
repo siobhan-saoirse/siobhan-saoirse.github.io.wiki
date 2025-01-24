@@ -1,4 +1,4 @@
-Siobhan is a female (MtF 🏳️‍⚧️) Irish-American 19-year-old programmer, mad scientist, modder and a content creator who was born in 10/29/2005. She is the administrator of the Black Mesa Research Facility 'Black Mesa East' in Gensokyo, Japan. She has created numerous mods and experiments that changed the world.
+Siobhan-chan is a female (MtF 🏳️‍⚧️) Irish-American 19-year-old programmer, mad scientist, modder and a content creator who was born in 10/29/2005. She is the administrator of the Black Mesa Research Facility 'Black Mesa East' in Gensokyo, Japan. She has created numerous mods and experiments that changed the world.
 
 ## History
 Siobhan had a very dark past. It's best that we don't talk about that.
