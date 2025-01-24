@@ -5,7 +5,7 @@ Siobhan had a very dark past. It's best that we don't talk about that.
 Let's get to the actual good stuff.  In 2023, Siobhan injected GMod Player DNA into herself and gained superpowers. She also gained the ability to warp reality, move through walls, warp physics and change the properties of anything.
 ## Documented Abilities
 
-## Passives
+### Passives
 1. Siobhan can toggle noclip and fly through walls. There is an alternate option of flying that she can do, which is done by activating a special rope that can make her float around in a spherical form when pulled. She can float in air and in water easily with this method. No side effects occur when using the alternate method, as it's intentions were not meant for that. The process of her floatation can be reverted by pressing a button next to the rope.
 2. Siobhan has a wife named Daria. She loves her so much. She shares her abilities with her wife and always hang out together
 3. Siobhan has autism and ADHD, meaning she is very hyperactive and smart.
