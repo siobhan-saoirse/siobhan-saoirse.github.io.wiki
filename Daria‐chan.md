@@ -13,3 +13,5 @@ Kern3l has the same abilities as Siobhan-chan, with a few differences:
 ## Gallery
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/kernalandsiobhan.gif?raw=true" width="128"/>
 < Kern3l comforting Siobhan-chan while she's sleeping.
+<br>
+<img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/kern3l_spherical.png?raw=true" width="128" alt="Siobhan using her alternate method of flying."/> < Kern3l using her alternate method of flying.
