@@ -23,8 +23,8 @@ Let's get to the actual good stuff.  In 2023, Siobhan injected GMod Player DNA i
 7. Siobhan has her younger, dark self hanging out with her, but she doesn't like her. She considers her to be her archenemy.
 8. Siobhan doesn't want her friends to be inappropriate. She doesn't wanna be inappropriate herself either.
 ## Gallery
-![siob1](./img/siobhan-chan/image.png)
-![siob2](./img/siobhan-chan/kernalandsiobhan.gif)
-![siob3](./img/siobhan-chan/paint3d_siobhan_drawing_transparent.png)
-![siob4](./img/siobhan-chan/simplistic_siob_commo_color_transparent.png)
-![siob5](./img/siobhan-chan/siobhan_whimsy_color.png)
+![siob1](https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/image.png?raw=true)
+![siob2](https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/kernalandsiobhan.gif?raw=true)
+![siob3](https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/paint3d_siobhan_drawing_transparent.png?raw=true)
+![siob4](https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/simplistic_siob_commo_color_transparent.png?raw=true)
+![siob5](https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/siobhan_whimsy_color.png?raw=true)
