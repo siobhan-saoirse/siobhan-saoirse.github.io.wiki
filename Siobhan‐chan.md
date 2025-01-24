@@ -6,7 +6,7 @@ Let's get to the actual good stuff.  In 2023, Siobhan injected GMod Player DNA i
 ## Documented Abilities
 
 ### Passives
-1. Siobhan can toggle noclip and fly through walls. There is an alternate option of flying that she can do, which is done by activating a special rope that can make her float around in a spherical form when pulled. She can float in air and in water easily with this method. No side effects occur when using the alternate method, as it's intentions were not meant for that. The process of her floatation can be reverted by pressing a button next to the rope.
+1. Siobhan can toggle noclip and fly through walls. There is an alternate option of flying that she can do, which is done by activating a special rope that can make her float around in a spherical form when pulled. She can float in air and in water easily with this method. No side effects occur when using the alternate method, as it's intentions were not meant to be inappropiate. Her spherical form can be reverted by pressing a button next to the rope.
 2. Siobhan has a wife named Daria. She loves her so much. She shares her abilities with her wife and always hang out together
 3. Siobhan has autism and ADHD, meaning she is very hyperactive and smart.
 4. Siobhan has a lot of friends. Her old friends abandoned and blocked her due to her controversial past.
@@ -16,7 +16,7 @@ Let's get to the actual good stuff.  In 2023, Siobhan injected GMod Player DNA i
 2. Siobhan makes too many mistakes.
 3. Siobhan can be easily manipulated if done correctly.
 4. Siobhan mostly doesn't have certain good habits, like taking her meds and washing her hands.
-5. Siobhan is overweight, therefore she walks kind of slow.
+5. Siobhan is mildly overweight, therefore she walks kind of slow.
 6. Siobhan is emotional.
 7. Siobhan has her younger, dark self hanging out with her, but she doesn't like her. She considers her to be her archenemy.
-8. Siobhan doesn't want her friends to be inappropriate.
+8. Siobhan doesn't want her friends to be inappropriate. She doesn't wanna be inappropriate herself either.
