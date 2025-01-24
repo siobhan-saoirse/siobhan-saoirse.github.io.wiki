@@ -23,9 +23,15 @@ Let's get to the actual good stuff.  In 2023, Siobhan injected GMod Player DNA i
 7. Siobhan doesn't want her friends to be inappropriate. She doesn't wanna be inappropriate herself either.
 ## Gallery
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/image.png?raw=true" width="128"/>
+<br>
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/kernalandsiobhan.gif?raw=true" width="128"/>
+<br>
+Kern3l comforting Siobhan-chan while she's sleeping.
+<br>
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/paint3d_siobhan_drawing_transparent.png?raw=true" width="128"/>
 <br>
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/simplistic_siob_commo_color_transparent.png?raw=true" width="128"/>
+<br>
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/siobhan_whimsy_color_transparent.png?raw=true" width="128"/>
+<br>
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/siobhan_spherical.png?raw=true" width="128" alt="Siobhan using her alternate method of flying."/> Siobhan using her alternate method of flying.
