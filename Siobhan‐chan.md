@@ -6,7 +6,7 @@ Let's get to the actual good stuff.  In 2023, Siobhan injected GMod Player DNA i
 ## Documented Abilities
 
 ### Passives
-1. Siobhan can toggle noclip and fly through walls. There is an alternate option of flying that she can do, which is done by activating a special rope that can make her float around in a spherical form when pulled. She can float in air and in water easily with this method. No side effects occur when using the alternate method, as it's intentions were not meant to be inappropiate. Her spherical form can be reverted by pressing a button next to the rope.
+1. Siobhan can toggle noclip and fly through walls. There is an alternate option of flying that she can do, which is done by activating a special rope that can make her float around in a spherical form when pulled. She can float in air and in water easily with this method. No side effects occur when using the alternate method, as it's intentions were not meant to be inappropriate. Her spherical form can be reverted by pressing a button next to the rope. It can be spread if asked politely along with the person promising they won't be inappropriate with this ability.
 2. Siobhan has a wife named Daria. She loves her so much. She shares her abilities with her wife and always hang out together
 3. Siobhan has autism and ADHD, meaning she is very hyperactive and smart.
 4. Siobhan has a lot of friends. Her old friends abandoned and blocked her due to her controversial past.
