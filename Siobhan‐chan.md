@@ -14,6 +14,7 @@ Let's get to the actual good stuff.  In 2023, Siobhan injected GMod Player DNA i
 4. Siobhan has a lot of friends. Her old friends abandoned and blocked her due to her controversial past.
 5. Siobhan tries to improve as a good person. Mistakes may occur.
 6. Siobhan spreads positivity and makes her friends as nice as possible.
+7. The flight movement can be changed in the spherical mode, allowing her to roll around.
 ### Negatives
 1. Siobhan has short temper, short attention span and is very sensitive.
 2. Siobhan makes too many mistakes.
