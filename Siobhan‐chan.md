@@ -1,0 +1,22 @@
+Siobhan is a female (MtF 🏳️‍⚧️) Irish-American 19-year-old programmer, mad scientist, modder and a content creator who was born in 10/29/2005. She is the administrator of the Black Mesa Research Facility 'Black Mesa East' in Gensokyo, Japan. She has created numerous mods and experiments that changed the world.
+
+## History
+Siobhan had a very dark past. It's best that we don't talk about that.
+Let's get to the actual good stuff.  In 2023, Siobhan injected GMod Player DNA into herself and gained superpowers. She also gained the ability to warp reality, move through walls, warp physics and change the properties of anything.
+## Documented Abilities
+
+## Passives
+1. Siobhan can toggle noclip and fly through walls. There is an alternate option of flying that she can do, which is done by activating a special rope that can make her float around in a spherical form when pulled. She can float in air and in water easily with this method. No side effects occur when using the alternate method, as it's intentions were not meant for that. The process of her floatation can be reverted by pressing a button next to the rope.
+2. Siobhan has a wife named Daria. She loves her so much. She shares her abilities with her wife and always hang out together
+3. Siobhan has autism and ADHD, meaning she is very hyperactive and smart.
+4. Siobhan has a lot of friends. Her old friends abandoned and blocked her due to her controversial past.
+5. Siobhan tries to improve as a good person. Mistakes may occur.
+### Negatives
+1. Siobhan has short temper, short attention span and is very sensitive.
+2. Siobhan makes too many mistakes.
+3. Siobhan can be easily manipulated if done correctly.
+4. Siobhan mostly doesn't have certain good habits, like taking her meds and washing her hands.
+5. Siobhan is overweight, therefore she walks kind of slow.
+6. Siobhan is emotional.
+7. Siobhan has her younger, dark self hanging out with her, but she doesn't like her. She considers her to be her archenemy.
+8. Siobhan doesn't want her friends to be inappropriate.
