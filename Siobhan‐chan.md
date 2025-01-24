@@ -16,12 +16,11 @@ Let's get to the actual good stuff.  In 2023, Siobhan injected GMod Player DNA i
 ### Negatives
 1. Siobhan has short temper, short attention span and is very sensitive.
 2. Siobhan makes too many mistakes.
-3. Siobhan can be easily manipulated if done correctly.
-4. Siobhan mostly doesn't have certain good habits, like taking her meds and washing her hands.
-5. Siobhan is mildly overweight, therefore she walks kind of slow.
-6. Siobhan is emotional.
-7. Siobhan has her younger, dark self hanging out with her, but she doesn't like her. She considers her to be her archenemy.
-8. Siobhan doesn't want her friends to be inappropriate. She doesn't wanna be inappropriate herself either.
+3. Siobhan mostly doesn't have certain good habits, like taking her meds and washing her hands.
+4. Siobhan is mildly overweight, therefore she walks kind of slow.
+5. Siobhan is emotional.
+6. Siobhan has her younger, dark self hanging out with her, but she doesn't like her. She considers her to be her archenemy.
+7. Siobhan doesn't want her friends to be inappropriate. She doesn't wanna be inappropriate herself either.
 ## Gallery
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/image.png?raw=true" width="256"/>
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/kernalandsiobhan.gif?raw=true" width="256"/>
