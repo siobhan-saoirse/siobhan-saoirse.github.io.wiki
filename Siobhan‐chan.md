@@ -7,6 +7,8 @@ Her abilities are not meant to be sexual nor inappropriate. I literally had norm
 ## History
 Siobhan had a very dark past. It's best that we don't talk about that.
 Let's get to the actual good stuff.  In 2023, Siobhan injected GMod Player DNA into herself and gained superpowers. She also gained the ability to warp reality, move through walls, warp physics and change the properties of anything.
+
+In Gensokyo, Siobhan is known to be the 'Gift of Gensokyo' for bringing peace to the world, and giving everyone her abilities.
 ## Documented Abilities
 
 ### Passives
