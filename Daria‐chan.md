@@ -8,6 +8,8 @@ Her abilities are not meant to be sexual nor inappropriate.
 # History
 Before August 9th, 2024. Kern3l and Siobhan-chan were friends. Since that day, they were both married and often hang out with each other, while also giving each other some love almost every day.
 
+In Gensokyo, Daria-chan is known as the 'Second Gift of Gensokyo' for being Siobhan-chan's wife, and overall being friendly to everyone, while also keeping Siobhan-chan company.
+
 ## Abilities
 Kern3l has the same abilities as Siobhan-chan, with a few differences:
 - Kern3l is 20% more overweight than Siobhan-chan. She weighs 350 lbs (158.7572 kg), making it even harder to move than it is for Siobhan.
