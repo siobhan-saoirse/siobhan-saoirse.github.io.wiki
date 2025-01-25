@@ -6,9 +6,9 @@ Her abilities are not meant to be sexual nor inappropriate. I literally had norm
 
 ## History
 Siobhan had a very dark past. It's best that we don't talk about that.
-Let's get to the actual good stuff.  In 2023, Siobhan injected GMod Player DNA into herself and gained superpowers. She also gained the ability to warp reality, move through walls, warp physics and change the properties of anything.
+Let's get to the actual good stuff.  In 2023, Siobhan injected GMod Player DNA into herself and gained superpowers, which also made her immortal. She also gained the ability to warp reality, move through walls, warp physics and change the properties of anything. Siobhan-chan can't take any damage nor die, as she is entirely in god mode. Notable exceptions to the 'god mode' are being crushed, self initiated self-destruction and emotions.
 
-In Gensokyo, Siobhan is known to be the 'Gift of Gensokyo' for bringing peace to the world, and giving everyone her abilities.
+In Gensokyo, Siobhan-chan is known to be the 'Gift of Gensokyo' for bringing peace to the world, and giving everyone her abilities. 
 ## Documented Abilities
 
 ### Passives
