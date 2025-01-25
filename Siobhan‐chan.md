@@ -27,6 +27,7 @@ In Gensokyo, Siobhan-chan is known to be the 'Gift of Gensokyo' for bringing pea
 5. Siobhan is emotional.
 6. Siobhan has her younger, dark self hanging out with her, but she doesn't like her. She considers her to be her archenemy.
 7. Siobhan doesn't want her friends to be inappropriate. She doesn't wanna be inappropriate herself either.
+8. Siobhan can have a traumatized look on her face. It depends on what is happening in her surroundings.
 ## Gallery
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/image.png?raw=true" width="128"/>
 <br>
