@@ -1,6 +1,6 @@
 - _This page is about the original character counterpart of Kern3l, for the real person, see [Kern3l](https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/wiki/Kern3l)_
 
-Kern3l, also known as Daria-chan is a  Russian-Estonian 19-year-old female (🏳️‍⚧️ MtF) programmer, mad scientist, content creator and the wife of Siobhan-chan. She helps Siobhan-chan with accuracy in her mods, along with her helping Siobhan-chan with many things.
+Kern3l, also known as Daria-chan is a  Russian-Estonian 18-year-old female (🏳️‍⚧️ MtF) programmer, mad scientist, content creator and the wife of Siobhan-chan. She helps Siobhan-chan with accuracy in her mods, along with her helping Siobhan-chan with many things.
 
 ## Disclaimer
 Her abilities are not meant to be sexual nor inappropriate.
