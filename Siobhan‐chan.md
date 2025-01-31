@@ -41,3 +41,8 @@ In Gensokyo, Siobhan-chan is known to be the 'Gift of Gensokyo' for bringing pea
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/siobhan_whimsy_color_transparent.png?raw=true" width="128"/>
 <br>
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/siobhan_spherical.png?raw=true" width="128" alt="Siobhan using her alternate method of flying."/> < Siobhan using her alternate method of flying.
+
+## Personal Life
+Siobhan was created by an unknown person, probably a Black Mesa scientist. She is a clone of her previous self who died in a high-risk nuclear incident, who was born 10 years earlier. Siobhan would evolve into an immortal nekomusume who gained the ability to manipulate anything, fly through anything and move through walls. She would eventually inject GMod Player DNA into her body, gaining even more impossible abilities.
+
+In October 29th, 2023, Siobhan would mysteriously be teleported in an irreversible resonance displacement, teleporting her to Gensokyo, a hidden region in Japan. She would be noticed a couple days later by a shrine maiden (Hakurei Reimu) and the whole region would realize that their gift they've been waiting for had finally showed up.
