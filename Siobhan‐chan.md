@@ -52,4 +52,4 @@ Since August 9th, 2024, Siobhan is married to Daria-chan, a person who happens t
 Siobhan would be loved by every humanoid things in Gensokyo as a result of the resonance displacement. She duplicated her abilities to every person who loved her in Gensokyo.
 ### Siobhan's Friends
 
-Siobhan met many friends, most of them being from the internet. The most notable friends that she met from the internet are Commo-chan, Nono, Fello and Daria-chan.
+Siobhan met many friends, most of them being from the internet. The most notable friends that she met from the internet are Commo-chan, Nono, Fello and Daria-chan. Daria-chan would eventually be her wife a few years later.
