@@ -48,3 +48,8 @@ Siobhan was created by an unknown person, probably a Black Mesa scientist. She i
 In October 29th, 2023, Siobhan would mysteriously be teleported in an irreversible resonance displacement, teleporting her to Gensokyo, a hidden region in Japan. She would be noticed a couple days later by a shrine maiden (Hakurei Reimu) and the whole region would realize that their gift they've been waiting for had finally showed up.
 
 Since August 9th, 2024, Siobhan is married to Daria-chan, a person who happens to be the chosen one for Siobhan. Siobhan would duplicate her abilities and merge it into Daria-chan's body, creating another immortal nekomusume.
+
+Siobhan would be loved by every humanoid things in Gensokyo as a result of the resonance displacement. She duplicated her abilities to every person who loved her in Gensokyo.
+### Siobhan's Friends
+
+Siobhan met many friends, most of them being from the internet. The most notable friends that she met from the internet are Commo-chan, Nono, Fello and Daria-chan.
