@@ -40,7 +40,7 @@ Siobhan would be loved by every humanoid things in Gensokyo as a result of the r
 
 The original surname of Siobhan is unknown, but the surname was changed to 'Kirisame', the surname of Marisa, in November of 2023. This was due to the entirety of Gensokyo's humanoids being attracted to her. The couple who's the most attracted to her is Reimu and Marisa, but everyone else in Gensokyo seems to love her the same exact way.
 
-In Gensokyo, Every humanoid is known to love her in a mixed way. It is often compared to a mix of love of their daughter, and the love of their wife.
+In Gensokyo, Every humanoid is known to love her in a mixed way. It is often compared to a mix of love of their daughter, and the love of their attractive wife.
 
 ### Siobhan's Friends
 
