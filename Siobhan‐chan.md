@@ -1,6 +1,6 @@
 - _This page is about the original character counterpart of Siobhan, for the real person, see [Siobhan](https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/wiki/Siobhan)_
 
-Siobhan (シオバンちゃん _Siobhan-chan_) is a female (MtF 🏳️‍⚧️) Irish-American 19-year-old programmer, mad scientist, modder and a content creator who was born in 10/29/2005. She is the administrator of the Black Mesa Research Facility 'Black Mesa East' in Gensokyo, Japan. She has created numerous mods and experiments that changed the world.
+Siobhan Kirisame (霧雨シボーン _Kirisame Siobhan_), also known as Siobhan-chan, is a female (MtF 🏳️‍⚧️) Irish-American 19-year-old programmer, mad scientist, modder and a content creator who was born in 10/29/2005. She is the administrator of the Black Mesa Research Facility 'Black Mesa East' in Gensokyo, Japan. She has created numerous mods and experiments that changed the world.
 ## Disclaimer
 Her abilities are not meant to be sexual, fetishistic nor inappropriate. I literally had normal dreams that had the 1st passive ability. I also took inspiration from Balloon Mario.
 
@@ -28,6 +28,20 @@ In Gensokyo, Siobhan-chan is known to be the 'Gift of Gensokyo' for bringing pea
 6. Siobhan has her younger, dark self hanging out with her, but she doesn't like her. She considers her to be her archenemy.
 7. Siobhan doesn't want her friends to be inappropriate. She doesn't wanna be inappropriate herself either.
 8. Siobhan can have a traumatized look on her face. It depends on what is happening in her surroundings.
+
+## Personal Life
+Siobhan was created by an unknown person, probably a Black Mesa scientist. She is a clone of her previous self who died in a high-risk nuclear incident, who was born 10 years earlier. Siobhan would evolve into an immortal nekomusume who gained the ability to manipulate anything, fly through anything and move through walls. She would eventually inject GMod Player DNA into her body, gaining even more impossible abilities.
+
+In October 29th, 2023, Siobhan would mysteriously be teleported in an irreversible resonance displacement, teleporting her to Gensokyo, a hidden region in Japan. She would be noticed a couple days later by a shrine maiden (Hakurei Reimu) and the whole region would realize that their gift they've been waiting for had finally showed up.
+
+Since August 9th, 2024, Siobhan is married to Daria-chan, a person who happens to be the chosen one for Siobhan. Siobhan would duplicate her abilities and merge it into Daria-chan's body, creating another immortal nekomusume.
+
+Siobhan would be loved by every humanoid things in Gensokyo as a result of the resonance displacement. She duplicated her abilities to every person who loved her in Gensokyo. The reason why she can fly in a spherical form is unknown.
+
+The original surname of Siobhan is unknown, but the surname was changed to 'Kirisame', the surname of Marisa, in November of 2023. This was due to the entirety of Gensokyo's humanoids being attracted to her. The one who's the most attracted to her is Reimu and Marisa, but everyone else in Gensokyo seems to love her the same exact way.
+### Siobhan's Friends
+
+Siobhan met many friends, most of them being from the internet. The most notable friends that she met from the internet are Commo-chan, Nono, Fello and Daria-chan. Daria-chan would eventually be her wife a few years later.
 ## Gallery
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/image.png?raw=true" width="128"/>
 <br>
@@ -39,15 +53,3 @@ In Gensokyo, Siobhan-chan is known to be the 'Gift of Gensokyo' for bringing pea
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/siobhan_whimsy_color_transparent.png?raw=true" width="128"/>
 <br>
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/siobhan_spherical.png?raw=true" width="128" alt="Siobhan using her alternate method of flying."/> < Siobhan using her alternate method of flying.
-
-## Personal Life
-Siobhan was created by an unknown person, probably a Black Mesa scientist. She is a clone of her previous self who died in a high-risk nuclear incident, who was born 10 years earlier. Siobhan would evolve into an immortal nekomusume who gained the ability to manipulate anything, fly through anything and move through walls. She would eventually inject GMod Player DNA into her body, gaining even more impossible abilities.
-
-In October 29th, 2023, Siobhan would mysteriously be teleported in an irreversible resonance displacement, teleporting her to Gensokyo, a hidden region in Japan. She would be noticed a couple days later by a shrine maiden (Hakurei Reimu) and the whole region would realize that their gift they've been waiting for had finally showed up.
-
-Since August 9th, 2024, Siobhan is married to Daria-chan, a person who happens to be the chosen one for Siobhan. Siobhan would duplicate her abilities and merge it into Daria-chan's body, creating another immortal nekomusume.
-
-Siobhan would be loved by every humanoid things in Gensokyo as a result of the resonance displacement. She duplicated her abilities to every person who loved her in Gensokyo. The reason why she can fly in a spherical form is unknown.
-### Siobhan's Friends
-
-Siobhan met many friends, most of them being from the internet. The most notable friends that she met from the internet are Commo-chan, Nono, Fello and Daria-chan. Daria-chan would eventually be her wife a few years later.
