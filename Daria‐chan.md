@@ -15,6 +15,10 @@ Kern3l has the same abilities as Siobhan-chan, with a few differences:
 - Kern3l is 20% more overweight than Siobhan-chan. She weighs 350 lbs (158.7572 kg), making it even harder to move than it is for Siobhan.
 - Kern3l can have heart-shaped pupils if Siobhan-chan is comforting her, or being given some love.
 
+## Personal Life
+
+The existence of Daria-chan was not known until Siobhan's unexpected arrival in Gensokyo. Siobhan and Daria-chan would be friends for a while, until they both started dating and then married each other during the day of August 9th, 2024. She would also be affected by the same resonance displacement that would teleport her to Siobhan while she's sleeping.
+
 ## Gallery
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/kernalandsiobhan.gif?raw=true" width="128"/>
 < Kern3l comforting Siobhan-chan while she's sleeping.
