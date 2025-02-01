@@ -38,7 +38,10 @@ Since August 9th, 2024, Siobhan is married to Daria-chan, a person who happens t
 
 Siobhan would be loved by every humanoid things in Gensokyo as a result of the resonance displacement. She duplicated her abilities to every person who loved her in Gensokyo. The reason why she can fly in a spherical form is unknown.
 
-The original surname of Siobhan is unknown, but the surname was changed to 'Kirisame', the surname of Marisa, in November of 2023. This was due to the entirety of Gensokyo's humanoids being attracted to her. The one who's the most attracted to her is Reimu and Marisa, but everyone else in Gensokyo seems to love her the same exact way.
+The original surname of Siobhan is unknown, but the surname was changed to 'Kirisame', the surname of Marisa, in November of 2023. This was due to the entirety of Gensokyo's humanoids being attracted to her. The couple who's the most attracted to her is Reimu and Marisa, but everyone else in Gensokyo seems to love her the same exact way.
+
+In Gensokyo, Every humanoid is known to love her in a mixed way. It is often compared to a mix of love of their daughter, and the love of their wife.
+
 ### Siobhan's Friends
 
 Siobhan met many friends, most of them being from the internet. The most notable friends that she met from the internet are Commo-chan, Nono, Fello and Daria-chan. Daria-chan would eventually be her wife a few years later.
