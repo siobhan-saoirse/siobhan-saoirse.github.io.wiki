@@ -6,7 +6,7 @@ The evidence of the creation of Commo Soyona is unknown, even though it was reve
 
 Commo was originally living in a planet with her parents in an unidentified habitable planet inside the Andromeda galaxy. A severe space weather incident caused her to migrate to the Milky-way galaxy and the planet Earth. Her home planet was destroyed by a large meteorite, killing everyone living inside of it, including her parents. Commo is the only survivor of the fallen unidentified planet.
 
-### Relationships
+## Relationships
 ### Siobhan Kirisame
 
 Siobhan and Commo are friends. Siobhan does however try to protect her from threats and other dangerous things.
