@@ -44,12 +44,9 @@ The original surname of Siobhan is unknown, but the surname was changed to 'Kiri
 Siobhan met many friends, most of them being from the internet. The most notable friends that she met from the internet are Commo-chan, Nono, Fello and Daria-chan. Daria-chan would eventually be her wife a few years later.
 ## Gallery
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/image.png?raw=true" width="128"/>
-<br>
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/kernalandsiobhan.gif?raw=true" width="128"/>
-< Kern3l comforting Siobhan-chan while she's sleeping.
-<br>
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/paint3d_siobhan_drawing_transparent.png?raw=true" width="128"/>
+<br>
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/simplistic_siob_commo_color_transparent.png?raw=true" width="128"/>
 <img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/siobhan_whimsy_color_transparent.png?raw=true" width="128"/>
-<br>
-<img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/siobhan_spherical.png?raw=true" width="128" alt="Siobhan using her alternate method of flying."/> < Siobhan using her alternate method of flying.
+<img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/siobhan_spherical.png?raw=true" width="128" alt="Siobhan using her alternate method of flying."/>
