@@ -15,6 +15,6 @@ Siobhan and Commo are friends. Siobhan does however try to protect her from thre
 
 Fello and Commo are currently dating. 
 
-### Daria-chan
+### Daria
 
 Daria and Commo are friends. Daria sometimes hangs out with Commo.
