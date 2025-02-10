@@ -20,7 +20,7 @@ Kern3l has the same abilities as Siobhan-chan, with a few differences:
 The existence of Daria-chan was not known until Siobhan's unexpected arrival in Gensokyo. Siobhan and Daria-chan would be friends for a while, until they both started dating and then married each other during the day of August 9th, 2024. She would also be affected by the same resonance displacement that would teleport her to Siobhan while she's sleeping.
 
 ## Gallery
-<img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/kernalandsiobhan.gif?raw=true" width="128"/>
+<img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan/kernalandsiobhan.gif?raw=true" width="128"/>
 < Kern3l comforting Siobhan-chan while she's sleeping.
 <br>
-<img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/kern3l_spherical.png?raw=true" width="128" alt="Siobhan using her alternate method of flying."/> < Kern3l using her alternate method of flying.
+<img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan/kern3l_spherical.png?raw=true" width="128" alt="Siobhan using her alternate method of flying."/> < Kern3l using her alternate method of flying.
