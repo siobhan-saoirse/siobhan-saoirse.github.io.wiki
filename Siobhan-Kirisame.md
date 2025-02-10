@@ -6,9 +6,9 @@ Her abilities are not meant to be sexual, fetishistic nor inappropriate. I liter
 
 ## History
 Siobhan had a very dark past. It's best that we don't talk about that.
-Let's get to the actual good stuff.  In 2023, Siobhan injected GMod Player DNA into herself and gained superpowers, which also made her immortal. She also gained the ability to warp reality, move through walls, warp physics and change the properties of anything. Siobhan-chan can't take any damage nor die, as she is entirely in god mode. Notable exceptions to the 'god mode' are being crushed, self initiated self-destruction and emotions.
+Let's get to the actual good stuff.  In 2023, Siobhan injected GMod Player DNA into herself and gained superpowers, which also made her immortal. She also gained the ability to warp reality, move through walls, warp physics and change the properties of anything. Siobhan can't take any damage nor die, as she is entirely in god mode. Notable exceptions to the 'god mode' are being crushed, self initiated self-destruction and emotions.
 
-In Gensokyo, Siobhan-chan is known to be the 'Gift of Gensokyo' for bringing peace to the world, and giving everyone her abilities. 
+In Gensokyo, Siobhan is known to be the 'Gift of Gensokyo' for bringing peace to the world, and giving everyone her abilities. 
 ## Documented Abilities
 
 ### Passives
@@ -34,7 +34,7 @@ Siobhan was created by an unknown person, probably a Black Mesa scientist. She i
 
 In October 29th, 2023, Siobhan would mysteriously be teleported in an irreversible resonance displacement, teleporting her to Gensokyo, a hidden region in Japan. She would be noticed a couple days later by a shrine maiden (Hakurei Reimu) and the whole region would realize that their gift they've been waiting for had finally showed up.
 
-Since August 9th, 2024, Siobhan is married to Daria-chan, a person who happens to be the chosen one for Siobhan. Siobhan would duplicate her abilities and merge it into Daria-chan's body, creating another immortal nekomusume.
+Since August 9th, 2024, Siobhan is married to Daria, a person who happens to be the chosen one for Siobhan. Siobhan would duplicate her abilities and merge it into Daria's body, creating another immortal nekomusume.
 
 Siobhan would be loved by every humanoid things in Gensokyo as a result of the resonance displacement. She duplicated her abilities to every person who loved her in Gensokyo. The reason why she can fly in a spherical form is unknown.
 
@@ -44,12 +44,12 @@ In Gensokyo, Every humanoid is known to love her in a mixed way. It is often com
 
 ### Siobhan's Friends
 
-Siobhan met many friends, most of them being from the internet. The most notable friends that she met from the internet are Commo-chan, Nono, Fello and Daria-chan. Daria-chan would eventually be her wife a few years later.
+Siobhan met many friends, most of them being from the internet. The most notable friends that she met from the internet are Commo, Nono, Fello and Daria. Daria would eventually be her wife a few years later.
 ## Gallery
-<img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/image.png?raw=true" width="128"/>
-<img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/kernalandsiobhan.gif?raw=true" width="128"/>
-<img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/paint3d_siobhan_drawing_transparent.png?raw=true" width="128"/>
+<img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan/image.png?raw=true" width="128"/>
+<img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan/kernalandsiobhan.gif?raw=true" width="128"/>
+<img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan/paint3d_siobhan_drawing_transparent.png?raw=true" width="128"/>
 <br>
-<img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/simplistic_siob_commo_color_transparent.png?raw=true" width="128"/>
-<img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/siobhan_whimsy_color_transparent.png?raw=true" width="128"/>
-<img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan-chan/siobhan_spherical.png?raw=true" width="128" alt="Siobhan using her alternate method of flying."/>
+<img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan/simplistic_siob_commo_color_transparent.png?raw=true" width="128"/>
+<img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan/siobhan_whimsy_color_transparent.png?raw=true" width="128"/>
+<img src="https://github.com/siobhan-saoirse/siobhan-saoirse.github.io/blob/master/img/siobhan/siobhan_spherical.png?raw=true" width="128" alt="Siobhan using her alternate method of flying."/>
