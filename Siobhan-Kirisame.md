@@ -19,6 +19,7 @@ In Gensokyo, Siobhan is known to be the 'Gift of Gensokyo' for bringing peace to
 5. Siobhan tries to improve as a good person. Mistakes may occur.
 6. Siobhan spreads positivity and makes her friends as nice as possible.
 7. The flight movement can be changed in the spherical mode, allowing her to roll around.
+8. Siobhan changed Gensokyo for the better, bringing peace and love to the world after years of partially world ending incidents. Everyone loves her as if she is their wife due to her strong efforts in making Gensokyo peaceful and full of love.
 ### Negatives
 1. Siobhan has short temper, short attention span and is very sensitive.
 2. Siobhan makes too many mistakes.
