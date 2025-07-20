@@ -1,4 +1,4 @@
-Commo Soyona is an extraterrestrial Star Bunny that was originally from the Andromeda galaxy. She has the ability to fly around like a shooting star around the world and can survive even without the requirement of oxygen. She is the girlfriend of Fello, a girl from Gensokyo who is similar to Yuuka Kazami. 
+Commo Soyona is an extraterrestrial Star Bunny that was originally from the Andromeda galaxy. She has the ability to fly around like a shooting star around the world and can survive even without the requirement of oxygen. She is the girlfriend of Goober, a girl from Gensokyo who is similar to Sanae. 
 
 ## Personal Life
 
@@ -11,9 +11,9 @@ Commo was originally living in a planet with her parents in an unidentified habi
 
 Siobhan and Commo are friends. Siobhan does however try to protect her from threats and other dangerous things.
 
-### Fello
+### Goober
 
-Fello and Commo are currently dating. 
+Goober and Commo are currently dating. 
 
 ### Daria
 
